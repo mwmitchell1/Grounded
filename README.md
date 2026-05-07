@@ -1,2 +1,2 @@
 # Grounded
-Code and definitions for the Grounded Payments System
+This repository provides Code and definitions for the Grounded Payments System
