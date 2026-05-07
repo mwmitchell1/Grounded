@@ -1,0 +1,83 @@
+# JSON formats for the Grounded Payments System
+
+"vendor": {
+    "vendor_id": "VEND-001",
+    "vendor_name": "Sparkle Clean Services",
+    "vendor_public_key": "-----------",
+    "community_id": "BRUN-1",
+    "community_name": "Brunswick East""vendor_address": {
+        "street": "123 Collins Street",
+        "city": "Melbourne",
+        "state": "VIC",
+        "post_code": "3000",
+        "country": "AUS",
+    },
+    "vendor_contact": {
+        "name": "Sarah Johnson",
+        "phone": "+61 222-3333",
+    }
+}
+
+
+"clearing_house": {
+    "clearing_house_id": "CH-78945",
+    "cleaning_house_name": "Brunswick Community Clearance House",
+    "community_id": "BRUNEAST",
+    "community_name": "Brunswick East""public_key": "-----------",
+    "cleaning_house_contact": {
+        "name": "Sarah Johnson",
+        "phone": "+61 222-3333",
+        "email": "sarah.j@nationalcleaninghouse.org",
+        "title": "Account Representative"
+    },
+    "clearing_house_address": {
+        "street": "123 Collins Street",
+        "city": "Melbourne",
+        "state": "VIC",
+        "post_code": "3000",
+        "country": "AUS",
+    }
+}
+
+"debit": {
+    "type": "SILVER",
+    "customer_number": "120089",
+    "issuing_holder_id": "VEND-001",
+    "holder_public_key": "-----------",
+    "debit_number": "3300556",
+    "issuing_holder_name": "Brunswick Food Exchange",
+    "issuing_community_id": "BRUNS-1",
+    "issuing_community_name": "Brunswick East",
+    "holder_type": "vendor",  # or clearance house
+    "holder_id": "VEND-001",
+    "holder_name": " Brunswick Food Exchange ",
+    "holder_public_key": “-----------“,
+    "issue_date": "2026-02-26",
+    "issue_time": "14:30:00",
+    "status": "HELD/REDEEMED/SUBSTITUTED/LOST"
+}
+
+{
+    "transaction"{
+        "debit_type": "SILVER",
+        "debit_number": "3300556",
+        "customer_number": "120089",
+        "issuing_vendor_id": "VEND-001",
+        "issuing_vendor_community_id": "BRUNS_1",
+        "vendor_public_key": "-----------",
+        "debit_number": "3300556",
+        "initiator_type": "CUSTOMER/VENDOR/CLEARANCE_HOUSE/ISSUER/HOLDER",
+        "initiator_name": "Brunswick Food Exchange",
+        "initiator_community_id": "BRUNS-1",
+        "initiator_community_name": "Brunswick East",
+        "initiator_community_id": "BRUNS-1",
+        "initiator_transaction_id": "300056""initiator_public_key": "----------------""receiver_name": "Brunswick Food Exchange",
+        "receiver_community_id": "BRUNS-1",
+        "receiver_community_name": "Brunswick East",
+        "receiver_community_id": "BRUNS-1",
+        "receiver_public_key": "----------------",
+        "transaction_type": "TRANSFER_IN,TRANSFER_OUT,REFUND,REDEEM,CLEARED,SUBSTITUTE",
+        "transaction_date": "2026-02-27",
+        "transaction_time": "14:30:00",
+    }
+}
